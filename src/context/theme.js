@@ -4,6 +4,8 @@ export const ThemeContext = createContext({
     themeMode: "light",
     darkTheme: () => {},
     lightTheme: () => {},
+    darkBg: () => {},
+    lightBg: () => {},
 }) 
 
 export const ThemeProvider = ThemeContext.Provider
